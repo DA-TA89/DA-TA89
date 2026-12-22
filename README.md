@@ -28,6 +28,6 @@ I build end-to-end data products — from **Star Schema Data Warehouses**, **aut
 ---
 
 ## 📫 Connect With Me
-
+- **Gmail:** anh.pt8925@gmail.com
 - **GitHub:** [github.com/DA-TA89](https://github.com/DA-TA89)
 - **Target Roles:** Data Analyst Intern · BI Intern · Junior Data Engineer
